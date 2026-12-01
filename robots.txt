@@ -1,4 +1,4 @@
 User-agent: *
-Disallow:
+Disallow: /assets/pdf/review/
 
 Sitemap: https://ahngeo.github.io/sitemap.xml
