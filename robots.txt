@@ -2,6 +2,6 @@
 permalink: /robots.txt
 ---
 User-agent: *
-Disallow:
+Disallow: /assets/pdf/review/
 
 Sitemap: {{ site.baseurl | prepend: site.url }}/sitemap.xml
